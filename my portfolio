@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Name | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Your Name</h1>
+    <p>Your Role or Field of Study (e.g., Software Developer | Data Analyst)</p>
+  </header>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>Write a short 2–3 sentence summary about your background, skills, and what opportunities you are looking for.</p>
+  </section>
+
+  <section id="projects">
+    <h2>My Projects</h2>
+    
+    <div class="project-card">
+      <h3>Project One Title</h3>
+      <p>Describe the problem you solved, the tools you used, and the outcome.</p>
+      <a href="https://github.com" target="_blank">View Project →</a>
+    </div>
+
+    <div class="project-card">
+      <h3>Project Two Title</h3>
+      <p>Describe your second project, its purpose, and your specific contribution.</p>
+      <a href="https://github.com" target="_blank">View Project →</a>
+    </div>
+  </section>
+
+  <footer id="contact">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:you@example.com">you@example.com</a></p>
+    <p>GitHub: <a href="https://github.com" target="_blank">https://github.com</a></p>
+  </footer>
+
+</body>
+</html>
