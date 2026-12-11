@@ -1,2 +1,3 @@
 # TPatrick
-My personal portfolio website showcasing my profile, education, skills, project, and achievement
+I am student in year 2 in biochemisty
+University of RWANDA
